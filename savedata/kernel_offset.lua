@@ -355,20 +355,6 @@ ps4_kernel_offset_list = {
         SYSENT_661_OFFSET   = 0x1107f00,
         JMP_RSI_GADGET      = 0x4c7ad
     },
-    [{ "9.00" }] = {
-        EVF_OFFSET          = 0x7f6f27,
-        PRISON0             = 0x111f870,
-        ROOTVNODE           = 0x21eff20,
-        SYSENT_661_OFFSET   = 0x1107f00,
-        JMP_RSI_GADGET      = 0x4c7ad
-    },
-    [{ "9.00" }] = {
-        EVF_OFFSET          = 0x7f6f27,
-        PRISON0             = 0x111f870,
-        ROOTVNODE           = 0x21eff20,
-        SYSENT_661_OFFSET   = 0x1107f00,
-        JMP_RSI_GADGET      = 0x4c7ad
-    },
     [{ "9.03", "9.04" }] = {
         EVF_OFFSET          = 0x7f4ce7,
         PRISON0             = 0x111b840,
